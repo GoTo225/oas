@@ -28,6 +28,15 @@
   "main": "dist/index.cjs",
   "module": "dist/index.js",
   "types": "dist/index.d.cts",
+  "browser": {
+    "dns/promises": false,
+    "fs": false,
+    "http": false,
+    "https": false,
+    "stream": false,
+    "stream/promises": false,
+    "zlib": false
+  },
   "engines": {
     "node": ">=22.19.0"
   },
